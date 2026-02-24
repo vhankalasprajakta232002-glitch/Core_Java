@@ -1,0 +1,64 @@
+class Admin
+{
+  int id;
+  String name;
+  double salary;
+  double allowance;
+
+void setId(int i)
+{
+  this.id=i;
+}
+
+void setName(String n)
+{
+  this.name=n;
+}
+
+void setSalary(double sal)
+{
+  this.salary=sal;
+}
+
+void setAllowance(double allow)
+{
+  this.allowance=allow;
+}
+
+
+}
+class AdminTest
+{
+
+  public static void main(String[] args)
+
+  {
+
+     Admin a1=new Admin();
+
+     Admin a2=new Admin();
+
+
+     a1.setId(101);
+     a1.setName("Prajakta");
+     a1.setSalary(25000);
+     a1.setAllowance(5000);
+
+
+     a2.setId(102);
+     a2.setName("Shivani");
+     a2.setSalary(30000);
+     a2.setAllowance(4000);
+
+
+
+   System.out.println("Admin details:" + ",Admin_id=" +a1.id+ ",Admin_name=" +a1.name+ ",Admin_salary=" +a1.salary+ ",Admin_allowance" +a1.allowance);
+
+
+  System.out.println("Admin details:" + ",Admin_id=" +a2.id+ ",Admin_name=" +a2.name+ ",Admin_salary=" +a2.salary+ ",Admin_allowance" +a2.allowance);
+
+
+}
+
+
+}
